@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: arsh-laptop-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: starter
+    disk:
+      name: arsh-orders
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATA_DIR
+        value: /var/data
+      - key: ALLOWED_ORIGIN
+        sync: false

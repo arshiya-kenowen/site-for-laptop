@@ -1,0 +1,8 @@
+{
+  "name": "arsh-laptop-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js API for ARSH LAPTOP store",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

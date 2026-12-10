@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18265b"><meta name="description" content="فروشگاه تخصصی لپ‌تاپ ARSH؛ مقایسه، انتخاب و ثبت سفارش لپ‌تاپ">
+  <title>ARSH LAPTOP | فروشگاه تخصصی لپ‌تاپ</title>
+  <link rel="preload" href="assets/fonts/NotoSansArabic-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/NotoSansArabic-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" as="image" href="assets/products/hero.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">ارسال سریع به سراسر کشور <span>•</span> مشاوره تخصصی پیش از خرید <span>•</span> ضمانت اصالت کالا</div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="ARSH LAPTOP"><span class="logo-mark">A</span><span>ARSH <small>LAPTOP</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+    <nav id="mainNav"><a class="active" href="#home">خانه</a><a href="#products">فروشگاه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#about">درباره ما</a></nav>
+    <button class="cart-trigger" id="cartOpen">سبد خرید <span>🛒</span><b id="cartCount">۰</b></button>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-content"><span class="eyebrow"><i></i> انتخابی مطمئن برای کار و زندگی</span><h1>تکنولوژی،<br><em>یک قدم جلوتر.</em></h1><p>لپ‌تاپ مناسب کار، طراحی، برنامه‌نویسی و بازی را با مشخصات شفاف و مشاوره تخصصی انتخاب کن.</p><div class="hero-actions"><a class="btn primary" href="#products">مشاهده محصولات <span>←</span></a><a class="link-btn" href="#categories">بر اساس برند انتخاب کن</a></div><div class="hero-points"><span>✓ ضمانت اصالت</span><span>✓ پشتیبانی خرید</span><span>✓ ارسال مطمئن</span></div></div>
+      <div class="hero-picture"><img src="assets/products/hero.svg" width="650" height="470" alt="تصویر لپ‌تاپ روی پس‌زمینه آبی نیلی" fetchpriority="high"><div class="hero-note"><b>انتخاب هوشمند</b><small>برای نیاز واقعی شما</small></div></div>
+    </section>
+    <section class="trust wrap" id="about"><div><b>ارسال مطمئن</b><small>بسته‌بندی ایمن</small></div><div><b>ضمانت اصالت کالا</b><small>اطلاعات شفاف محصول</small></div><div><b>مشاوره تخصصی</b><small>قبل از ثبت سفارش</small></div><div><b>پشتیبانی پاسخ‌گو</b><small>در تمام مراحل خرید</small></div></section>
+    <section class="wrap categories" id="categories"><div class="section-title"><div><span class="kicker">BRANDS</span><h2>برند مورد علاقه‌ات</h2></div><p>محصولات برندهای محبوب را یکجا ببین.</p></div><div class="brand-list" id="brandFilters"><button class="brand-chip active" data-brand="all">همه برندها</button><button class="brand-chip" data-brand="ASUS">ASUS</button><button class="brand-chip" data-brand="Lenovo">Lenovo</button><button class="brand-chip" data-brand="Apple">Apple</button><button class="brand-chip" data-brand="HP">HP</button><button class="brand-chip" data-brand="Acer">Acer</button></div></section>
+    <section class="wrap featured-brands" id="featuredBrands">
+      <div class="section-title"><div><span class="kicker">TOP BRANDS</span><h2>برندهای منتخب</h2></div><p>از میان برندهای معتبر، لپ‌تاپ مناسب خودت را پیدا کن.</p></div>
+      <div class="featured-brand-grid">
+        <button class="featured-brand-card" type="button" data-brand="ASUS" aria-label="مشاهده محصولات ایسوس"><span class="featured-brand-logo asus-logo">ASUS</span><strong>ایسوس</strong><small>۱۰ محصول</small><span class="brand-card-arrow">←</span></button>
+        <button class="featured-brand-card" type="button" data-brand="Lenovo" aria-label="مشاهده محصولات لنوو"><span class="featured-brand-logo lenovo-logo">Lenovo</span><strong>لنوو</strong><small>۱۰ محصول</small><span class="brand-card-arrow">←</span></button>
+        <button class="featured-brand-card" type="button" data-brand="Apple" aria-label="مشاهده محصولات اپل"><span class="featured-brand-logo apple-logo">Apple</span><strong>اپل</strong><small>۱۰ محصول</small><span class="brand-card-arrow">←</span></button>
+        <button class="featured-brand-card" type="button" data-brand="HP" aria-label="مشاهده محصولات اچ‌پی"><span class="featured-brand-logo hp-logo">hp</span><strong>اچ‌پی</strong><small>۱۰ محصول</small><span class="brand-card-arrow">←</span></button>
+        <button class="featured-brand-card" type="button" data-brand="Acer" aria-label="مشاهده محصولات ایسر"><span class="featured-brand-logo acer-logo">acer</span><strong>ایسر</strong><small>۱۰ محصول</small><span class="brand-card-arrow">←</span></button>
+      </div>
+    </section>
+    <section class="wrap products" id="products"><div class="section-title products-title"><div><span class="kicker">OUR PRODUCTS</span><h2>محصولات منتخب</h2><p class="muted">مدل‌ها را بررسی کن و به سبد خریدت اضافه کن.</p></div><div class="tools"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="نام یا مشخصات لپ‌تاپ..." autocomplete="off"></label><select id="sortSelect" aria-label="مرتب‌سازی"><option value="featured">پیشنهاد ویژه</option><option value="low">ارزان‌ترین</option><option value="high">گران‌ترین</option></select></div></div><p class="result-count" id="filterStatus">در حال دریافت محصولات...</p><div class="product-grid" id="productGrid" aria-live="polite"></div><div class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد.</div></section>
+    <section class="promo wrap"><div><span class="kicker">NEED A HAND?</span><h2>برای انتخاب مطمئن<br>کنارت هستیم.</h2><p>اگر بین چند مدل مرددی، از طریق فرم تماس درخواست مشاوره ثبت کن.</p><a class="btn light" href="mailto:hello@arshlaptop.example">درخواست مشاوره <span>←</span></a></div><img src="assets/products/hero.svg" alt="لپ‌تاپ" width="360" height="260" loading="lazy"></section>
+  </main>
+  <footer class="footer"><a class="logo" href="#home"><span class="logo-mark">A</span><span>ARSH <small>LAPTOP</small></span></a><p>انتخاب آگاهانه، خرید مطمئن.</p><small>© ۲۰۲۶ ARSH LAPTOP — تمامی حقوق محفوظ است.</small></footer>
+  <div class="backdrop" id="drawerBackdrop"></div><aside class="drawer" id="cartDrawer" aria-label="سبد خرید" aria-modal="true"><div class="drawer-head"><h3>سبد خرید شما</h3><button class="close" id="cartClose" aria-label="بستن">×</button></div><div class="cart-items" id="cartItems"></div><div class="drawer-foot"><div class="total"><span>جمع کل</span><b id="cartTotal">۰ تومان</b></div><button class="btn primary full" id="checkoutBtn">ثبت سفارش <span>←</span></button><small>ثبت سفارش به معنی پرداخت آنلاین نیست؛ هماهنگی نهایی با شما انجام می‌شود.</small></div></aside>
+  <dialog class="checkout-dialog" id="checkoutDialog"><form id="checkoutForm"><div class="dialog-head"><h3>ثبت اطلاعات سفارش</h3><button type="button" class="close" id="checkoutClose">×</button></div><label>نام و نام خانوادگی<input name="customerName" required minlength="3" maxlength="80" autocomplete="name"></label><label>شماره تماس<input name="phone" required inputmode="tel" pattern="[0-9۰-۹+() -]{8,20}" autocomplete="tel"></label><label>آدرس تحویل<textarea name="address" required minlength="8" maxlength="500" rows="3" autocomplete="street-address"></textarea></label><label>توضیحات (اختیاری)<textarea name="notes" maxlength="500" rows="2"></textarea></label><button class="btn primary full" type="submit">ارسال درخواست سفارش</button><p class="form-message" id="formMessage" role="status"></p></form></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="config.js?v=20261210-3"></script><script src="catalog.js?v=20261210-3"></script><script src="script.js?v=20261210-3" defer></script>
+</body></html>
